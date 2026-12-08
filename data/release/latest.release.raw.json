@@ -66,7 +66,7 @@
   "releases_url": "https://api.github.com/repos/privatenumber/tsx/releases{/id}",
   "deployments_url": "https://api.github.com/repos/privatenumber/tsx/deployments",
   "created_at": "2022-03-15T20:15:42Z",
-  "updated_at": "2026-12-06T07:57:50Z",
+  "updated_at": "2026-12-08T10:21:42Z",
   "pushed_at": "2026-09-25T03:45:36Z",
   "git_url": "git://github.com/privatenumber/tsx.git",
   "ssh_url": "git@github.com:privatenumber/tsx.git",
@@ -74,8 +74,8 @@
   "svn_url": "https://github.com/privatenumber/tsx",
   "homepage": "https://tsx.hirok.io",
   "size": 3043,
-  "stargazers_count": 12334,
-  "watchers_count": 12334,
+  "stargazers_count": 12364,
+  "watchers_count": 12364,
   "language": "TypeScript",
   "has_issues": true,
   "has_projects": false,
@@ -83,7 +83,7 @@
   "has_wiki": false,
   "has_pages": false,
   "has_discussions": false,
-  "forks_count": 292,
+  "forks_count": 293,
   "mirror_url": null,
   "archived": false,
   "disabled": false,
@@ -111,9 +111,9 @@
     "watch"
   ],
   "visibility": "public",
-  "forks": 292,
+  "forks": 293,
   "open_issues": 142,
-  "watchers": 12334,
+  "watchers": 12364,
   "default_branch": "master",
   "permissions": {
     "admin": false,
@@ -123,6 +123,6 @@
     "pull": false
   },
   "temp_clone_token": "",
-  "network_count": 292,
+  "network_count": 293,
   "subscribers_count": 19
 }
