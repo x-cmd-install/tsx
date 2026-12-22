@@ -83,11 +83,11 @@
   "has_wiki": false,
   "has_pages": false,
   "has_discussions": false,
-  "forks_count": 296,
+  "forks_count": 294,
   "mirror_url": null,
   "archived": false,
   "disabled": false,
-  "open_issues_count": 129,
+  "open_issues_count": 131,
   "license": {
     "key": "mit",
     "name": "MIT License",
@@ -111,8 +111,8 @@
     "watch"
   ],
   "visibility": "public",
-  "forks": 296,
-  "open_issues": 129,
+  "forks": 294,
+  "open_issues": 131,
   "watchers": 12287,
   "default_branch": "master",
   "permissions": {
@@ -123,6 +123,6 @@
     "pull": false
   },
   "temp_clone_token": "",
-  "network_count": 296,
+  "network_count": 294,
   "subscribers_count": 19
 }
